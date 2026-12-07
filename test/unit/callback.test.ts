@@ -38,7 +38,7 @@ describe('callback interface', () => {
       (value, callback) => {
         assert.ok(value);
         assert.ok(callback);
-        setTimeout(callback, 10);
+        process.nextTick(callback);
       },
       { callbacks: true },
       (err) => {
@@ -57,9 +57,9 @@ describe('callback interface', () => {
       (value, callback) => {
         assert.ok(value);
         assert.ok(callback);
-        setTimeout(() => {
+        process.nextTick(() => {
           callback(undefined, false);
-        }, 10);
+        });
       },
       { callbacks: true },
       (err) => {
