@@ -1,3 +1,3 @@
-export { default as createProcessor } from './createProcessor.ts';
-export { default } from './maximizeIterator.ts';
+export { default as createProcessor } from './create-processor.ts';
+export { default } from './maximize-iterator.ts';
 export * from './types.ts';

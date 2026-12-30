@@ -1,5 +1,5 @@
 import nextCallback from 'iterator-next-callback';
-import createProcessor from './createProcessor.ts';
+import createProcessor from './create-processor.ts';
 
 import type { Callback, EachFunction, ForEachOptions, Processor, ProcessorOptions } from './types.ts';
 
